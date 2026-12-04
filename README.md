@@ -26,4 +26,4 @@ which aim to use QC devices as an accelerator. Considered topics are:
   * [Report](https://hal.science/hal-05702803)
 * 2026
   * [Call for Contributions](./2026)
-  * [Event](https://submissions.pasc-conference.org/pasc26_program/views/at_a_glance.html#:~:text=MS1I%20%2D%203rd%20High%20Performance%20Computing%20meets%20Quantum%20Computing%20(HPC%2BQC%2726))
+  * [Event](https://pasc-conference.org/pasc26/program#:~:text=MS1I%20%2D%203rd%20High%20Performance%20Computing%20meets%20Quantum%20Computing%20(HPC%2BQC%2726)%C2%A0)
