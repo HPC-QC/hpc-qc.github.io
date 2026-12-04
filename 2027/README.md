@@ -11,7 +11,7 @@ Considered topics are:
 - Hybrid quantum-HPC workflows;
 - QC simulations.
 
-The forth edition will provide attendees with updates on the current state-of-the-art, trends, and developments in this domain, while engaging with experts in the field, enabling knowledge transfer and fostering future collaborations. Speakers will describe their experiences, the techniques they implemented, and the subsequent new developments, which will cover a wide range of perspectives, including those from domain scientists and technical engineers. The mini-symposium’s topics are relevant to all application developers and users, spanning the scientific fields represented at the conference.
+The fourth edition will provide attendees with updates on the current state-of-the-art, trends, and developments in this domain, while engaging with experts in the field, enabling knowledge transfer and fostering future collaborations. Speakers will describe their experiences, the techniques they implemented, and the subsequent new developments, which will cover a wide range of perspectives, including those from domain scientists and technical engineers. The mini-symposium’s topics are relevant to all application developers and users, spanning the scientific fields represented at the conference.
 
 ## Submission process
 
