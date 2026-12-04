@@ -1,14 +1,14 @@
-# Call for Contributions at "3rd High Performance Computing meets Quantum Computing" (HPC+QC'26)
+# Call for Contributions at "4th High Performance Computing meets Quantum Computing" (HPC+QC'27)
 
 As part of the [PASC'27 Conference](https://pasc-conference.org/pasc27/), we would like to submit a proposal for a [Minisymposium](https://pasc-conference.org/pasc27/submission/guidelines-for-minisymposia/) on the subject of "High Performance Computing meets Quantum Computing". This is the 4th edition of the Minisymposium we organized at PASC'24, PASC'25, and PASC'26 (see the [list of previous editions](https://hpc-qc.github.io/#previous-editions)).
 
-The goal of our proposal is to establish a regular mini-symposium event at PASC as a yearly venue, where researchers and developers can discuss their experiences with application development with QC algorithms, specifically related to the integration of applications currently running on "traditional" HPC systems, which aim to use QC devices as an accelerator.
+The goal of our proposal is to establish a regular mini-symposium event at PASC as a yearly venue, where researchers and developers can discuss their experiences with quantum computing application development, covering the design, implementation and execution of hybrid quantum-classical workflows and the broader integration of quantum computing into the HPC ecosystem.
 
 Considered topics are:
 - Theoretical development of QC algorithms;
 - QC software development;
 - Integration of QC systems with the existing HPC infrastructure;
-- Use QC as an accelerator for HPC applications;
+- Hybrid quantum-HPC workflows;
 - QC simulations.
 
 The forth edition will provide attendees with updates on the current state-of-the-art, trends, and developments in this domain, while engaging with experts in the field, enabling knowledge transfer and fostering future collaborations. Speakers will describe their experiences, the techniques they implemented, and the subsequent new developments, which will cover a wide range of perspectives, including those from domain scientists and technical engineers. The mini-symposium’s topics are relevant to all application developers and users, spanning the scientific fields represented at the conference.
@@ -27,7 +27,7 @@ Finally, preference will be given to sessions where speakers give only one talk 
 
 # Call for Contributions
 
-If you are interested to join the proposal for the submission as a speaker, please send an email to `alfio.lazzaro AT hpe.com` with a draft of:
+If you are interested to join the proposal for the submission as a speaker, please fill this [module](https://forms.gle/NQRYdHQukoQtZ4MdA) with a draft of:
 
 * a title of the presentation (max 10 words);
 * authors and speakers;
@@ -42,5 +42,15 @@ If the minisymposium proposal is accepted (Acceptance notifications is 24 Februa
 
 **The slides and a report of the event will be published.**
 
+## Organizers
+
+* Luigi Iapichino, Leibniz-Rechenzentrum (LRZ), Germany
+* Alfio Lazzaro, HPE EMEA Research Labs, Switzerland
+* Jeanette Miriam Lorenz, Fraunhofer IKS, Germany
+
 ## Diversity and Inclusivity
 We will invite speakers from multiple institutions based in different countries, with an aim to include diverse and underrepresented groups, including geographic, gender, ethnicity, and early career categories. We will post a notice that we will require that participants follow a safe and harassment free environment for all.
+
+## Contact
+
+Send an email to `alfio.lazzaro AT hpe.com`.
